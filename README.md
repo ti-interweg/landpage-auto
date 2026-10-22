@@ -1,4 +1,4 @@
-#  Landing Page – Seguro Auto | Interweg
+#  Landing Page - Seguro Auto | Interweg
 
 Este repositório contém a **landing page de Seguro Auto da Interweg**, desenvolvida com foco em **conversão de leads**, performance e clareza na proposta de valor.
 
